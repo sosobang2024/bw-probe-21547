@@ -1,0 +1,139 @@
+START Sun Dec  6 22:41:01 UTC 2026 host=DengLuLudeMac-mini.local user=dll
+json_ok 20250
+--- APPLICATIONS ---
+Android Studio.app
+ChatGPT.app
+Clash Verge.app
+Cursor.app
+DingTalk.app
+GarageBand.app
+iMovie.app
+Keynote.app
+Numbers.app
+Pages.app
+Safari.app
+SearchTool.app
+SV360 Station.app
+Utilities
+Visual Studio Code.app
+WeChat.app
+Xcode.app
+--- NATIVEMESSAGINGHOSTS ---
+NMH /Users/dll/Library/Application Support/Google/Chrome/NativeMessagingHosts
+total 8
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 .
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 ..
+-rw-r--r--@ 1 dll  staff  411 Jun 15 14:16 com.anthropic.claude_browser_extension.json
+NMHFILE /Users/dll/Library/Application Support/Google/Chrome/NativeMessagingHosts/com.anthropic.claude_browser_extension.json
+{
+  "name": "com.anthropic.claude_browser_extension",
+  "description": "Claude Browser Extension Native Host",
+  "path": "/Applications/Claude.app/Contents/Helpers/chrome-native-host",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://dihbgbndebgnbjfmelmegjepbnkhlgni/",
+    "chrome-extension://fcoeoabgfenejglbffodgkkbkcdhcgfn/",
+    "chrome-extension://dngcpimnedloihjnnfngkgjoidhnaolf/"
+  ]
+}NMH /Users/dll/Library/Application Support/Microsoft Edge/NativeMessagingHosts
+total 8
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 .
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 ..
+-rw-r--r--@ 1 dll  staff  411 Jun 15 14:16 com.anthropic.claude_browser_extension.json
+NMHFILE /Users/dll/Library/Application Support/Microsoft Edge/NativeMessagingHosts/com.anthropic.claude_browser_extension.json
+{
+  "name": "com.anthropic.claude_browser_extension",
+  "description": "Claude Browser Extension Native Host",
+  "path": "/Applications/Claude.app/Contents/Helpers/chrome-native-host",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://dihbgbndebgnbjfmelmegjepbnkhlgni/",
+    "chrome-extension://fcoeoabgfenejglbffodgkkbkcdhcgfn/",
+    "chrome-extension://dngcpimnedloihjnnfngkgjoidhnaolf/"
+  ]
+}NMH /Users/dll/Library/Application Support/BraveSoftware/Brave-Browser/NativeMessagingHosts
+total 8
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 .
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 ..
+-rw-r--r--@ 1 dll  staff  411 Jun 15 14:16 com.anthropic.claude_browser_extension.json
+NMHFILE /Users/dll/Library/Application Support/BraveSoftware/Brave-Browser/NativeMessagingHosts/com.anthropic.claude_browser_extension.json
+{
+  "name": "com.anthropic.claude_browser_extension",
+  "description": "Claude Browser Extension Native Host",
+  "path": "/Applications/Claude.app/Contents/Helpers/chrome-native-host",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://dihbgbndebgnbjfmelmegjepbnkhlgni/",
+    "chrome-extension://fcoeoabgfenejglbffodgkkbkcdhcgfn/",
+    "chrome-extension://dngcpimnedloihjnnfngkgjoidhnaolf/"
+  ]
+}NMH /Users/dll/Library/Application Support/Vivaldi/NativeMessagingHosts
+total 8
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 .
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 ..
+-rw-r--r--@ 1 dll  staff  411 Jun 15 14:16 com.anthropic.claude_browser_extension.json
+NMHFILE /Users/dll/Library/Application Support/Vivaldi/NativeMessagingHosts/com.anthropic.claude_browser_extension.json
+{
+  "name": "com.anthropic.claude_browser_extension",
+  "description": "Claude Browser Extension Native Host",
+  "path": "/Applications/Claude.app/Contents/Helpers/chrome-native-host",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://dihbgbndebgnbjfmelmegjepbnkhlgni/",
+    "chrome-extension://fcoeoabgfenejglbffodgkkbkcdhcgfn/",
+    "chrome-extension://dngcpimnedloihjnnfngkgjoidhnaolf/"
+  ]
+}NMH /Users/dll/Library/Application Support/Chromium/NativeMessagingHosts
+total 8
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 .
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 ..
+-rw-r--r--@ 1 dll  staff  411 Jun 15 14:16 com.anthropic.claude_browser_extension.json
+NMHFILE /Users/dll/Library/Application Support/Chromium/NativeMessagingHosts/com.anthropic.claude_browser_extension.json
+{
+  "name": "com.anthropic.claude_browser_extension",
+  "description": "Claude Browser Extension Native Host",
+  "path": "/Applications/Claude.app/Contents/Helpers/chrome-native-host",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://dihbgbndebgnbjfmelmegjepbnkhlgni/",
+    "chrome-extension://fcoeoabgfenejglbffodgkkbkcdhcgfn/",
+    "chrome-extension://dngcpimnedloihjnnfngkgjoidhnaolf/"
+  ]
+}NMH /Users/dll/Library/Application Support/com.operasoftware.Opera/NativeMessagingHosts
+total 8
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 .
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 ..
+-rw-r--r--@ 1 dll  staff  411 Jun 15 14:16 com.anthropic.claude_browser_extension.json
+NMHFILE /Users/dll/Library/Application Support/com.operasoftware.Opera/NativeMessagingHosts/com.anthropic.claude_browser_extension.json
+{
+  "name": "com.anthropic.claude_browser_extension",
+  "description": "Claude Browser Extension Native Host",
+  "path": "/Applications/Claude.app/Contents/Helpers/chrome-native-host",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://dihbgbndebgnbjfmelmegjepbnkhlgni/",
+    "chrome-extension://fcoeoabgfenejglbffodgkkbkcdhcgfn/",
+    "chrome-extension://dngcpimnedloihjnnfngkgjoidhnaolf/"
+  ]
+}NMH /Users/dll/Library/Application Support/Arc/User Data/NativeMessagingHosts
+total 8
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 .
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 ..
+-rw-r--r--@ 1 dll  staff  411 Jun 15 14:16 com.anthropic.claude_browser_extension.json
+NMHFILE /Users/dll/Library/Application Support/Arc/User Data/NativeMessagingHosts/com.anthropic.claude_browser_extension.json
+{
+  "name": "com.anthropic.claude_browser_extension",
+  "description": "Claude Browser Extension Native Host",
+  "path": "/Applications/Claude.app/Contents/Helpers/chrome-native-host",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://dihbgbndebgnbjfmelmegjepbnkhlgni/",
+    "chrome-extension://fcoeoabgfenejglbffodgkkbkcdhcgfn/",
+    "chrome-extension://dngcpimnedloihjnnfngkgjoidhnaolf/"
+  ]
+}--- PM ---
+--- GROUP ---
+--- SAFARI ---
+ls: /Users/dll/Library/Safari: Operation not permitted
+ls: /Users/dll/Library/Containers/com.apple.Safari/Data/Library: Operation not permitted
+--- WALLETID AS ---
