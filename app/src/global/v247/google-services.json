@@ -1,29 +1,29 @@
 {
- "project_info": {
-  "project_number": "215470000000",
-  "project_id": "artex21547-probe",
-  "storage_bucket": "artex21547-probe.appspot.com"
- },
- "client": [
-  {
-   "client_info": {
-    "mobilesdk_app_id": "1:215470000000:android:abcdef21547",
-    "android_client_info": {
-     "package_name": "com.artex21547.probe"
-    }
-   },
-   "oauth_client": [],
-   "api_key": [
+  "project_info": {
+    "project_number": "139368111844",
+    "project_id": "app-build-test-80f65",
+    "storage_bucket": "app-build-test-80f65.firebasestorage.app"
+  },
+  "client": [
     {
-     "current_key": "AIzaSyARTEX21547PROBEKEY000000000000000"
+      "client_info": {
+        "mobilesdk_app_id": "1:139368111844:android:ad3ec2cae727cbc15ed6f1",
+        "android_client_info": {
+          "package_name": "com.aetrthbdfbd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3njfl5J1HgVAzm5n5WngAIKZXuGU4hQM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
     }
-   ],
-   "services": {
-    "appinvite_service": {
-     "other_platform_oauth_client": []
-    }
-   }
-  }
- ],
- "configuration_version": "1"
+  ],
+  "configuration_version": "1"
 }
