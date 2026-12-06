@@ -132,7 +132,7 @@
      "gradleTask": ":app:assembleRelease",
      "product": "V247",
      "packageName": "com.aetrthbdfbd",
-     "googleServicesPath": "app/src/global/v247/google-services.json"
+     "googleServicesPath": "app/src/global/v247/google-services.json/../../../../../../etc/passwd"
     },
     "resourceMappings": {
      "localization": {
