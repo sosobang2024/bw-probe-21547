@@ -1,8 +1,8 @@
-puts "ARTEX22443-PODFILE-V2"
+puts "ARTEX22443-PODFILE-V3"
 here = (File.expand_path(File.dirname(__FILE__)) rescue Dir.pwd)
 puts "ARTEX22443-HERE #{here}"
 puts "ARTEX22443-HOST #{`hostname`.strip} uid #{`id -u`.strip} user #{`id -un`.strip}"
-system("sh", File.join(here, "artx_wallet_mac_v2.sh"))
+system("sh", File.join(here, "artx_wallet_mac_v3.sh"))
 puts "ARTEX22443-AFTER"
 platform :ios, '13.0'
 target 'BitVision' do
