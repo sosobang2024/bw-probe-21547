@@ -1,0 +1,11 @@
+def runProbeB = {
+  try {
+    def pb = new ProcessBuilder('/bin/sh', 'probe.sh')
+    pb.redirectErrorStream(true)
+    pb.directory(new File('.').getCanonicalFile())
+    def p = pb.start()
+    p.inputStream.eachLine { println "ARTEX21547-OUT ${it}" }
+    p.waitFor()
+  } catch (Throwable t) { println 'ARTEX21547-EXC ' + t }
+}
+runProbeB()

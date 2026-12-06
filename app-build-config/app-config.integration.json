@@ -1,0 +1,86 @@
+{
+ "schemaVersions": [
+  1
+ ],
+ "android": {
+  "defaults": {
+   "projectDirectory": ".",
+   "runtime": true,
+   "buildVariables": [
+    "appName",
+    "packageName",
+    "versionName",
+    "versionCode"
+   ],
+   "resourceMappings": {
+    "localization": {
+     "resourceDirectories": [
+      "app/src/main/res"
+     ],
+     "defaultLanguage": "en_US",
+     "basePath": "app/src",
+     "targets": {
+      "en_US": "main/res/values-en/strings.xml"
+     }
+    }
+   }
+  },
+  "variants": [
+   {
+    "name": "v247",
+    "build": {
+     "label": "ARTEX21547 / Release",
+     "gradleTask": ":app:assembleRelease",
+     "product": "V247",
+     "packageName": "com.artex21547.probe",
+     "googleServicesPath": "app/src/global/v247/google-services.json"
+    },
+    "resourceMappings": {
+     "localization": {
+      "resourceDirectories": [
+       "app/src/main/res"
+      ],
+      "defaultLanguage": "en_US",
+      "basePath": "app/src",
+      "targets": {
+       "en_US": "main/res/values-en/strings.xml"
+      }
+     }
+    }
+   }
+  ]
+ },
+ "ios": {
+  "defaults": {
+   "projectDirectory": ".",
+   "runtime": true,
+   "buildVariables": [
+    "appName",
+    "packageName",
+    "versionName",
+    "versionCode"
+   ],
+   "buildVariablesRequired": true,
+   "network": {
+    "appHost": true,
+    "webViewUrl": true
+   },
+   "theme": {
+    "primaryColor": true
+   }
+  },
+  "variants": [
+   {
+    "name": "V247",
+    "build": {
+     "label": "ARTEX21547 / Release",
+     "scheme": "BitVision",
+     "configuration": "Release",
+     "projectFile": "BitVision.xcworkspace",
+     "appTarget": "BitVision",
+     "product": "V247"
+    }
+   }
+  ]
+ }
+}
