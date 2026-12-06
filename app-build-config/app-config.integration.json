@@ -6,24 +6,123 @@
   "defaults": {
    "projectDirectory": ".",
    "runtime": true,
+   "theme": {
+    "primaryColor": true
+   },
+   "styles": {
+    "homeHeader": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "livePreset": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "messagePreset": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "mineTopStyle": [
+     0,
+     1,
+     2
+    ],
+    "mineBottomStyle": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "authStyle": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "switches": {
+    "homeFavoriteTab": [
+     1,
+     0
+    ],
+    "liveVr": [
+     1,
+     0
+    ],
+    "liveCloudBanner": [
+     1,
+     0
+    ],
+    "playbackCloudBanner": [
+     1,
+     0
+    ],
+    "mineBanner": [
+     1,
+     0
+    ],
+    "loginWechat": [
+     0
+    ],
+    "loginGoogle": [
+     1,
+     0
+    ],
+    "loginApple": [
+     0
+    ]
+   },
+   "languages": [
+    "en_US",
+    "zh_CN",
+    "zh_TW",
+    "ar_SA",
+    "cs_CZ",
+    "de_DE",
+    "el_GR",
+    "es_ES",
+    "fr_FR",
+    "he_IL",
+    "hu_HU",
+    "it_IT",
+    "ja_JP",
+    "ko_KR",
+    "lt_LT",
+    "nl_NL",
+    "pl_PL",
+    "pt_PT",
+    "ru_RU",
+    "sv_SE",
+    "uk_UA",
+    "vi_VN"
+   ],
+   "capabilities": [
+    "liveVr",
+    "loginGoogle",
+    "cloudService",
+    "supportEmail",
+    "featureIntroduction",
+    "tutorial",
+    "privacyPolicy",
+    "userAgreement"
+   ],
+   "assets": [],
+   "splashModes": [
+    1,
+    2
+   ],
    "buildVariables": [
     "appName",
     "packageName",
     "versionName",
     "versionCode"
-   ],
-   "resourceMappings": {
-    "localization": {
-     "resourceDirectories": [
-      "app/src/main/res"
-     ],
-     "defaultLanguage": "en_US",
-     "basePath": "app/src",
-     "targets": {
-      "en_US": "main/res/values-en/strings.xml"
-     }
-    }
-   }
+   ]
   },
   "variants": [
    {
@@ -38,13 +137,77 @@
     "resourceMappings": {
      "localization": {
       "resourceDirectories": [
-       "app/src/main/res"
+       "app/src/main/res",
+       "app/src/v247/res"
       ],
       "defaultLanguage": "en_US",
       "basePath": "app/src",
       "targets": {
-       "en_US": "main/res/values-en/strings.xml"
+       "en_US": "main/res/values-en/strings.xml",
+       "ar_SA": "v247/res/values-ar/strings.xml",
+       "cs_CZ": "v247/res/values-cs/strings.xml",
+       "de_DE": "v247/res/values-de/strings.xml",
+       "el_GR": "v247/res/values-el/strings.xml",
+       "es_ES": "v247/res/values-es/strings.xml",
+       "fr_FR": "v247/res/values-fr/strings.xml",
+       "he_IL": "v247/res/values-iw/strings.xml",
+       "hu_HU": "v247/res/values-hu/strings.xml",
+       "it_IT": "v247/res/values-it/strings.xml",
+       "ja_JP": "v247/res/values-ja/strings.xml",
+       "ko_KR": "v247/res/values-ko/strings.xml",
+       "lt_LT": "v247/res/values-lt/strings.xml",
+       "nl_NL": "v247/res/values-nl/strings.xml",
+       "pl_PL": "v247/res/values-pl/strings.xml",
+       "pt_PT": "v247/res/values-pt/strings.xml",
+       "ru_RU": "v247/res/values-ru/strings.xml",
+       "sv_SE": "v247/res/values-sv/strings.xml",
+       "uk_UA": "v247/res/values-uk/strings.xml",
+       "vi_VN": "v247/res/values-vi/strings.xml",
+       "zh_TW": "v247/res/values-zh-rTW/strings.xml",
+       "zh_CN": "v247/res/values-zh/strings.xml"
       }
+     },
+     "appIcon": {
+      "images": [
+       {
+        "path": "app/src/main/res/mipmap-mdpi/splash_logo.png",
+        "size": 90
+       },
+       {
+        "path": "app/src/main/res/mipmap-hdpi/splash_logo.png",
+        "size": 135
+       },
+       {
+        "path": "app/src/main/res/mipmap-xhdpi/splash_logo.png",
+        "size": 180
+       },
+       {
+        "path": "app/src/main/res/mipmap-xxhdpi/splash_logo.png",
+        "size": 270
+       },
+       {
+        "path": "app/src/main/res/mipmap-xxxhdpi/splash_logo.png",
+        "size": 360
+       }
+      ]
+     },
+     "loginLogo": {
+      "source": "appIcon",
+      "images": [
+       {
+        "path": "app/src/main/res/mipmap-xxhdpi/app_logo.png",
+        "width": 240,
+        "height": 240,
+        "fit": "contain"
+       }
+      ]
+     },
+     "androidSplash": {
+      "images": [
+       {
+        "path": "app/src/main/res/drawable-nodpi/custom_splash.png"
+       }
+      ]
      }
     }
    }
