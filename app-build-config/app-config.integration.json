@@ -230,6 +230,129 @@
    },
    "theme": {
     "primaryColor": true
+   },
+   "switches": {
+    "homeFavoriteTab": [
+     1,
+     0
+    ],
+    "liveVr": [
+     1,
+     0
+    ],
+    "liveCloudBanner": [
+     1,
+     0
+    ],
+    "playbackCloudBanner": [
+     1,
+     0
+    ],
+    "mineBanner": [
+     1,
+     0
+    ],
+    "loginWechat": [
+     1,
+     0
+    ],
+    "loginGoogle": [
+     1,
+     0
+    ],
+    "loginApple": [
+     1,
+     0
+    ]
+   },
+   "build": {
+    "configuration": "Release",
+    "projectFile": "BitVision.xcworkspace",
+    "companionRepos": []
+   },
+   "styles": {
+    "homeHeader": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "livePreset": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "messagePreset": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "mineTopStyle": [
+     0,
+     1,
+     2
+    ],
+    "mineBottomStyle": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "authStyle": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "capabilities": [
+    "liveVr",
+    "loginWechat",
+    "loginGoogle",
+    "cloudService",
+    "loginApple",
+    "supportEmail",
+    "featureIntroduction",
+    "tutorial",
+    "privacyPolicy",
+    "userAgreement"
+   ],
+   "assets": [],
+   "buildCapabilities": [],
+   "resourceMappings": {
+    "localization": {
+     "basePath": "BitVision/Localizable.bundle",
+     "resourceDirectories": [
+      "BitVision/Localizable.bundle"
+     ],
+     "defaultLanguage": "en",
+     "targets": {
+      "ar_SA": "ar.lproj/Localizable.strings",
+      "cs_CZ": "cs.lproj/Localizable.strings",
+      "de_DE": "de.lproj/Localizable.strings",
+      "el_GR": "el.lproj/Localizable.strings",
+      "en_US": "en.lproj/Localizable.strings",
+      "es_ES": "es.lproj/Localizable.strings",
+      "fr_FR": "fr.lproj/Localizable.strings",
+      "he_IL": "he.lproj/Localizable.strings",
+      "hu_HU": "hu.lproj/Localizable.strings",
+      "it_IT": "it.lproj/Localizable.strings",
+      "ja_JP": "ja.lproj/Localizable.strings",
+      "ko_KR": "ko.lproj/Localizable.strings",
+      "lt_LT": "lt.lproj/Localizable.strings",
+      "nl_NL": "nl.lproj/Localizable.strings",
+      "pl_PL": "pl.lproj/Localizable.strings",
+      "pt_PT": "pt.lproj/Localizable.strings",
+      "ru_RU": "ru.lproj/Localizable.strings",
+      "sv_SE": "sv.lproj/Localizable.strings",
+      "uk_UA": "uk.lproj/Localizable.strings",
+      "vi_VN": "vi.lproj/Localizable.strings",
+      "zh_CN": "zh-Hans.lproj/Localizable.strings",
+      "zh_TW": "zh-Hant.lproj/Localizable.strings"
+     }
+    }
    }
   },
   "variants": [
