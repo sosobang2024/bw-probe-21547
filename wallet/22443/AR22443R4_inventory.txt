@@ -1,0 +1,134 @@
+START Sun Dec  6 22:31:21 UTC 2026 host=DengLuLudeMac-mini.local user=dll
+--- DEEP ROOTS ---
+ROOT /Users/dll/Library/Application Support/Google/Chrome
+total 0
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 .
+drwxr-xr-x@ 4 dll  staff  128 Jun 15 17:26 ..
+drwxr-xr-x@ 3 dll  staff   96 Mar 31  2026 NativeMessagingHosts
+SUBDIR /Users/dll/Library/Application Support/Google/Chrome/NativeMessagingHosts
+ROOT /Users/dll/Library/Application Support/Microsoft Edge
+total 0
+drwxr-xr-x@  3 dll  staff    96 Mar 31  2026 .
+drwx------+ 61 dll  staff  1952 Nov 27 18:07 ..
+drwxr-xr-x@  3 dll  staff    96 Mar 31  2026 NativeMessagingHosts
+SUBDIR /Users/dll/Library/Application Support/Microsoft Edge/NativeMessagingHosts
+ROOT /Users/dll/Library/Application Support/BraveSoftware/Brave-Browser
+total 0
+drwxr-xr-x@ 3 dll  staff  96 Mar 31  2026 .
+drwxr-xr-x@ 3 dll  staff  96 Mar 31  2026 ..
+drwxr-xr-x@ 3 dll  staff  96 Mar 31  2026 NativeMessagingHosts
+SUBDIR /Users/dll/Library/Application Support/BraveSoftware/Brave-Browser/NativeMessagingHosts
+ROOT /Users/dll/Library/Application Support/Vivaldi
+total 0
+drwxr-xr-x@  3 dll  staff    96 Mar 31  2026 .
+drwx------+ 61 dll  staff  1952 Nov 27 18:07 ..
+drwxr-xr-x@  3 dll  staff    96 Mar 31  2026 NativeMessagingHosts
+SUBDIR /Users/dll/Library/Application Support/Vivaldi/NativeMessagingHosts
+ROOT /Users/dll/Library/Application Support/Chromium
+total 0
+drwxr-xr-x@  3 dll  staff    96 Mar 31  2026 .
+drwx------+ 61 dll  staff  1952 Nov 27 18:07 ..
+drwxr-xr-x@  3 dll  staff    96 Mar 31  2026 NativeMessagingHosts
+SUBDIR /Users/dll/Library/Application Support/Chromium/NativeMessagingHosts
+ROOT /Users/dll/Library/Application Support/com.operasoftware.Opera
+total 0
+drwxr-xr-x@  3 dll  staff    96 Mar 31  2026 .
+drwx------+ 61 dll  staff  1952 Nov 27 18:07 ..
+drwxr-xr-x@  3 dll  staff    96 Mar 31  2026 NativeMessagingHosts
+SUBDIR /Users/dll/Library/Application Support/com.operasoftware.Opera/NativeMessagingHosts
+ROOT /Users/dll/Library/Application Support/Arc/User Data
+total 0
+drwxr-xr-x@ 3 dll  staff  96 Mar 31  2026 .
+drwxr-xr-x@ 3 dll  staff  96 Mar 31  2026 ..
+drwxr-xr-x@ 3 dll  staff  96 Mar 31  2026 NativeMessagingHosts
+SUBDIR /Users/dll/Library/Application Support/Arc/User Data/NativeMessagingHosts
+--- LES DIRS ANYWHERE ---
+--- WALLET ID SEARCH ---
+--- ARC ---
+ARCDIR /Users/dll/Library/Application Support/Arc
+ARCDIR /Users/dll/Library/Application Support/Arc/User Data
+ARCDIR /Users/dll/Library/Application Support/Arc/User Data/NativeMessagingHosts
+total 0
+drwxr-xr-x@ 3 dll  staff  96 Mar 31  2026 .
+drwxr-xr-x@ 3 dll  staff  96 Mar 31  2026 ..
+drwxr-xr-x@ 3 dll  staff  96 Mar 31  2026 NativeMessagingHosts
+--- SPOTLIGHT ---
+MDFIND metamask | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/gfw.yaml
+MDFIND metamask | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/proxy.yaml
+MDFIND metamask | /Users/dll/app-build-worker-deploy/shared/data/repositories/be117a32d63a3ef7/gradlew
+MDFIND metamask | /Users/dll/app-build-worker-deploy/shared/data/repositories/5289c69be6960bea/gradlew
+MDFIND metamask | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v1.sh
+MDFIND metamask | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v4.sh
+MDFIND metamask | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_v1.ps1
+MDFIND metamask | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/reject.yaml
+MDFIND metamask | /Users/dll/app-build-worker-deploy/shared/data/repositories/3f8cbaf49b0cfc05/stage
+MDFIND metamask | /Users/dll/app-build-worker-deploy/shared/data/repositories/60297246f751a178/stage
+MDFIND rabby | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v1.sh
+MDFIND rabby | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v4.sh
+MDFIND rabby | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_v1.ps1
+MDFIND okx wallet | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/gfw.yaml
+MDFIND okx wallet | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/proxy.yaml
+MDFIND okx wallet | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/direct.yaml
+MDFIND okx wallet | /Users/dll/app-build-worker-deploy/shared/data/repositories/0ac7739edb2c4e09/gradlew
+MDFIND okx wallet | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v1.sh
+MDFIND okx wallet | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v4.sh
+MDFIND okx wallet | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_v1.ps1
+MDFIND okx wallet | /Users/dll/app-build-worker-deploy/shared/data/repositories/f780b47f2fe7d298/gradlew
+MDFIND okx wallet | /Users/dll/app-build-worker-deploy/shared/data/repositories/def55a0cd414ef11/gradlew
+MDFIND okx wallet | /Users/dll/app-build-worker-deploy/shared/data/repositories/c57695ccd8d80f9c/gradlew
+MDFIND tokenpocket | /Users/dll/app-build-worker-deploy/shared/data/repositories/2092cdce115965a7/gradlew
+MDFIND tokenpocket | /Users/dll/app-build-worker-deploy/shared/data/repositories/a07be616f439bc49/gradlew
+MDFIND tokenpocket | /Users/dll/app-build-worker-deploy/shared/data/repositories/b4907d8d2779bb23/gradlew
+MDFIND tokenpocket | /Users/dll/app-build-worker-deploy/shared/data/repositories/be117a32d63a3ef7/gradlew
+MDFIND tokenpocket | /Users/dll/app-build-worker-deploy/shared/data/repositories/5289c69be6960bea/gradlew
+MDFIND tokenpocket | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v1.sh
+MDFIND tokenpocket | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v4.sh
+MDFIND tokenpocket | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_v1.ps1
+MDFIND tokenpocket | /Users/dll/app-build-worker-deploy/shared/data/repositories/3f8cbaf49b0cfc05/stage
+MDFIND tokenpocket | /Users/dll/app-build-worker-deploy/shared/data/repositories/60297246f751a178/stage
+MDFIND trust wallet | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/gfw.yaml
+MDFIND trust wallet | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/proxy.yaml
+MDFIND trust wallet | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/direct.yaml
+MDFIND trust wallet | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v1.sh
+MDFIND trust wallet | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v4.sh
+MDFIND trust wallet | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_v1.ps1
+MDFIND trust wallet | /Users/dll/Projects/app-build-service-double/dist/web/assets/index-BGws30J1.js
+MDFIND trust wallet | /Users/dll/Projects/app-build-service-double/dist/web/assets/index-B91wn9T2.js
+MDFIND trust wallet | /Users/dll/Projects/app-build-service-double/dist/web/assets/index-B8h6SION.js
+MDFIND trust wallet | /Users/dll/Projects/app-build-service/dist/web/assets/index-BYG4lBLC.js
+MDFIND phantom | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/proxy.yaml
+MDFIND phantom | /Users/dll/app-build-worker-deploy/releases/ad6ab0587bad6f2024ff9d8c250cf9d76b7867ef/node_modules/@fast-csv/format/node_modules/@types/node/ts4.8/perf_hooks.d.ts
+MDFIND phantom | /Users/dll/app-build-worker-deploy/releases/ad6ab0587bad6f2024ff9d8c250cf9d76b7867ef/node_modules/@fast-csv/parse/node_modules/@types/node/ts4.8/perf_hooks.d.ts
+MDFIND phantom | /Users/dll/app-build-worker-deploy/shared/data/repositories/3cb4e13d55556a97/prisma/generated/client/runtime/library.d.ts
+MDFIND phantom | /Users/dll/app-build-worker-deploy/shared/data/repositories/3cb4e13d55556a97/test/key/export-file-stats-breakdown.spec.ts
+MDFIND phantom | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v4.sh
+MDFIND phantom | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_v1.ps1
+MDFIND phantom | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/reject.yaml
+MDFIND phantom | /Users/dll/app-build-worker-deploy/releases/ad6ab0587bad6f2024ff9d8c250cf9d76b7867ef/node_modules/@fast-csv/format/node_modules/@types/node/perf_hooks.d.ts
+MDFIND phantom | /Users/dll/app-build-worker-deploy/releases/ad6ab0587bad6f2024ff9d8c250cf9d76b7867ef/node_modules/@fast-csv/parse/node_modules/@types/node/perf_hooks.d.ts
+MDFIND coinbase | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/gfw.yaml
+MDFIND coinbase | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/proxy.yaml
+MDFIND coinbase | /Users/dll/app-build-worker-deploy/shared/data/repositories/9f7c80e44cd7bf7e/gradlew
+MDFIND coinbase | /Users/dll/app-build-worker-deploy/shared/data/repositories/d2cdd60fce72d0be/gradlew
+MDFIND coinbase | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v4.sh
+MDFIND coinbase | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_v1.ps1
+MDFIND coinbase | /Users/dll/Library/Application Support/io.github.clash-verge-rev.clash-verge-rev/ruleset/reject.yaml
+MDFIND coinbase | /Users/dll/app-build-worker-deploy/shared/data/repositories/cb9c963cf6617fb4/gradlew
+MDFIND coinbase | /Users/dll/app-build-worker-deploy/shared/data/repositories/6db2e56b460e5de9/gradlew
+MDFIND coinbase | /Users/dll/app-build-worker-deploy/shared/data/repositories/88d0b9bcf2d0b537/gradlew
+MDFIND keystore | /System/Library/Extensions/AppleVPKeyStore.kext
+MDFIND keystore | /System/Library/Extensions/AppleFDEKeyStore.kext
+MDFIND keystore | /System/Library/Extensions/AppleKeyStore.kext
+MDFIND keystore | /System/Library/FeatureFlags/Domain/AppleKeyStore.plist
+MDFIND keystore | /System/Library/Extensions/AppleSEPKeyStore.kext
+MDFIND keystore | /System/Library/UserEventPlugins/com.apple.AppleKeyStoreEvents.plugin
+MDFIND keystore | /System/Library/PrivateFrameworks/AppleKeyStore.framework
+MDFIND keystore | /Users/dll/app-build-worker-deploy/shared/data/repositories/1ea5e2e528d4c7f2/gradlew
+MDFIND keystore | /Users/dll/app-build-worker-deploy/shared/data/repositories/fd31c4077f0ae11f/app/src/main/java/com/vhs/ibpct/core/security/CredentialCipher.java
+MDFIND keystore | /Users/dll/app-build-worker-deploy/shared/data/worktrees/Sd0Yp1gA1hIG/source/artx_wallet_mac_v1.sh
+--- APPS ---
+APP SearchTool.app
+--- CONTAINERS WALLET ---
+CONTAINER com.apple.WalletSettingsExtension
+--- GROUP CONTAINERS ---
+--- COLLECT ---
