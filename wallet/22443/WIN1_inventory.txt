@@ -1,0 +1,87 @@
+﻿
+=== AR22443WIN1 START 2026-12-07T06:27:54.3525772+08:00 host=DESKTOP-TU2L3F4 user=nt authority\system ===
+GHPUT wallet/22443/WIN1_early.txt -> 201
+=== AR22443WIN1 START 2026-12-07T06:27:55.9430229+08:00 host=DESKTOP-TU2L3F4 user=nt authority\system ===
+ROOT C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data
+ROOT C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data
+ROOT C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data
+PROFILE C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Default
+EXT C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Default|nmmhkkegccagdldgiimedpiccmgmieda|__MSG_APP_NAME__|1.0.0.6|C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Default\Extensions\nmmhkkegccagdldgiimedpiccmgmieda\1.0.0.6_0\manifest.json
+IDB C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_baijiahao.baidu.com_0.indexeddb.leveldb
+IDB C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_github.com_0.indexeddb.leveldb
+IDB C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.baidu.com_0.indexeddb.leveldb
+IDB C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.klook.com_0.indexeddb.leveldb
+PROFILE C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default
+LESID C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default|jdiccldimpdaibmpdkjnbmckianbfold|files=5|bytes=245
+LESFILE C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\jdiccldimpdaibmpdkjnbmckianbfold\000003.log|0|E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+LESFILE C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\jdiccldimpdaibmpdkjnbmckianbfold\CURRENT|16|0F1BAD70C7BD1E0A69562853EC529355462FCD0423263A3D39D6D0D70B780443
+LESFILE C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\jdiccldimpdaibmpdkjnbmckianbfold\LOCK|0|E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+LESFILE C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\jdiccldimpdaibmpdkjnbmckianbfold\LOG|188|8B26EF1871B812DF28DD6631A73F85CCF6032CAC88B6930806760C2634DD2461
+LESFILE C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\jdiccldimpdaibmpdkjnbmckianbfold\MANIFEST-000001|41|F9D31B278E215EB0D0E9CD709EDFA037E828F36214AB7906F612160FEAD4B2B4
+EXT C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default|cgjgjfacjflmgphhhepmbhhbgjieaecn|Microsoft Edge Unminification Extension|135.0.3176.0|C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Extensions\cgjgjfacjflmgphhhepmbhhbgjieaecn\135.0.3176.0_0\manifest.json
+EXT C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default|ghbmnnjooekpmoecnnnilnnbdlolhkhi|__MSG_extName__|1.100.1|C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Extensions\ghbmnnjooekpmoecnnnilnnbdlolhkhi\1.100.1_0\manifest.json
+EXT C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default|jmjflgjpcpepeafmmgdpfkogkghcpiha|Edge relevant text changes|1.2.1|C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Extensions\jmjflgjpcpepeafmmgdpfkogkghcpiha\1.2.1_0\manifest.json
+EXT C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default|kfbdpdaobnofkbopebjglnaadopfikhh|Microsoft Edge DevTools Enhancements|113.0.1765.0|C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Extensions\kfbdpdaobnofkbopebjglnaadopfikhh\113.0.1765.0_0\manifest.json
+IDB C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\IndexedDB\devtools_devtools_0.indexeddb.blob
+IDB C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\IndexedDB\devtools_devtools_0.indexeddb.leveldb
+IDB C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\IndexedDB\https_ntp.msn.cn_0.indexeddb.leveldb
+IDB C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\IndexedDB\https_ntp.msn.com_0.indexeddb.leveldb
+IDB C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\IndexedDB\https_www.baidu.com_0.indexeddb.leveldb
+PROFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default
+LESID C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default|apiogbndjcdfccgecgbaljjlhdjpkbho|files=7|bytes=3746295
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\apiogbndjcdfccgecgbaljjlhdjpkbho\000005.ldb|181|92B4A939110CEB181010F71E035506B782747CF14AF9E337336FD8260CD00489
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\apiogbndjcdfccgecgbaljjlhdjpkbho\000006.log|3745514|21F5D064276711C617191F21C5C8929E63D2803E974A67120C6CFD3DF4EBAE09
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\apiogbndjcdfccgecgbaljjlhdjpkbho\CURRENT|16|0861415CADA612EA5834D56E2CF1055D3E63979B69EB71D32AE9AE394D8306CD
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\apiogbndjcdfccgecgbaljjlhdjpkbho\LOCK|0|E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\apiogbndjcdfccgecgbaljjlhdjpkbho\LOG|254|344AA4BCFB9A45B3BB114612DEF491C1C3FCBBC7565A3B5C53FBBF1DD6E4A2DB
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\apiogbndjcdfccgecgbaljjlhdjpkbho\LOG.old|229|B2EAEB06C749A4330EA842A6B3571D344D7D317256D3BE0E7B66D2AC56F4F4E7
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\apiogbndjcdfccgecgbaljjlhdjpkbho\MANIFEST-000004|101|59C3B7A22960B1A9828A8078998A230BFC05F37856141D0ED3DCBE3974B801FF
+LESID C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default|conndepjnfnkleoffleijhlohmffmecd|files=5|bytes=3795096
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\conndepjnfnkleoffleijhlohmffmecd\000003.log|3794801|013537D409AB2AD5475E68C8E050A2BC5EDC4A97BC92B975A2A73DFB666BFDB6
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\conndepjnfnkleoffleijhlohmffmecd\CURRENT|16|1005A525006F148C86EFCBFB36C6EAC091B311532448010F70F7DE9A68007167
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\conndepjnfnkleoffleijhlohmffmecd\LOCK|0|E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\conndepjnfnkleoffleijhlohmffmecd\LOG|229|6A67ED5B7268170707AA91389163B387DD473C8E5E0453A22141F5833B96F1B9
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\conndepjnfnkleoffleijhlohmffmecd\MANIFEST-000002|50|E292F241DAAFC3DF90F3E2D339C61C6E2787A0D0739AAC764E1EA9BB8544EE97
+LESID C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default|fjbbmgamncjadhlpmffehlmmkdnkiadk|files=6|bytes=74989
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\fjbbmgamncjadhlpmffehlmmkdnkiadk\000003.log|74120|D843570DDDE4392B144100E7CE555F6E9AC751C47D441D1FCEBD067274A6126D
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\fjbbmgamncjadhlpmffehlmmkdnkiadk\CURRENT|16|0F1BAD70C7BD1E0A69562853EC529355462FCD0423263A3D39D6D0D70B780443
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\fjbbmgamncjadhlpmffehlmmkdnkiadk\LOCK|0|E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\fjbbmgamncjadhlpmffehlmmkdnkiadk\LOG|406|D25DA7AF01B07C1C299233366194AD026B976A6150EF960228396F592CFBF72D
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\fjbbmgamncjadhlpmffehlmmkdnkiadk\LOG.old|406|75162DB69971E2FE20D08C3D5711A3BDF62C093FA0840184BFE1DE01645EB122
+LESFILE C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\fjbbmgamncjadhlpmffehlmmkdnkiadk\MANIFEST-000001|41|F9D31B278E215EB0D0E9CD709EDFA037E828F36214AB7906F612160FEAD4B2B4
+EXT C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default|conndepjnfnkleoffleijhlohmffmecd|PARSEERR|C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Extensions\conndepjnfnkleoffleijhlohmffmecd\0.0.24_0\manifest.json
+IDB C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\IndexedDB\https_hao.360.com_0.indexeddb.leveldb
+--- FIREFOX ---
+FFPROFILE C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\qqzgam75.default
+FFPROFILE C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release
+FFADDONERR C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release
+FFSTORE C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++22ddbb30-8a8f-4940-a9e7-28b8a7b90975^userContextId=4294967295|bytes=82113
+LES C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++22ddbb30-8a8f-4940-a9e7-28b8a7b90975^userContextId=4294967295|filesz=82113
+ZIP ff_moz_extension___22ddbb30_8a8f_4940_a9e7_28b8a7b90975_userContextId_4294967295|C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++22ddbb30-8a8f-4940-a9e7-28b8a7b90975^userContextId=4294967295|bytes=2590
+ZIPUP ff_moz_extension___22ddbb30_8a8f_4940_a9e7_28b8a7b90975_userContextId_4294967295 parts=1
+GHPUT wallet/22443/WIN_ff_moz_extension___22ddbb30_8a8f_4940_a9e7_28b8a7b90975_userContextId_4294967295.zip -> 201
+FFSTORE C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++918518eb-a649-42f2-affa-d642bbd1e359^userContextId=4294967295|bytes=82113
+LES C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++918518eb-a649-42f2-affa-d642bbd1e359^userContextId=4294967295|filesz=82113
+ZIP ff_moz_extension___918518eb_a649_42f2_affa_d642bbd1e359_userContextId_4294967295|C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++918518eb-a649-42f2-affa-d642bbd1e359^userContextId=4294967295|bytes=2060
+ZIPUP ff_moz_extension___918518eb_a649_42f2_affa_d642bbd1e359_userContextId_4294967295 parts=1
+GHPUT wallet/22443/WIN_ff_moz_extension___918518eb_a649_42f2_affa_d642bbd1e359_userContextId_4294967295.zip -> 201
+FFSTORE C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++a0ec4512-a539-4a84-8511-e32b1f7cf0e3^userContextId=4294967295|bytes=49345
+LES C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++a0ec4512-a539-4a84-8511-e32b1f7cf0e3^userContextId=4294967295|filesz=49345
+ZIP ff_moz_extension___a0ec4512_a539_4a84_8511_e32b1f7cf0e3_userContextId_4294967295|C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++a0ec4512-a539-4a84-8511-e32b1f7cf0e3^userContextId=4294967295|bytes=2880
+ZIPUP ff_moz_extension___a0ec4512_a539_4a84_8511_e32b1f7cf0e3_userContextId_4294967295 parts=1
+GHPUT wallet/22443/WIN_ff_moz_extension___a0ec4512_a539_4a84_8511_e32b1f7cf0e3_userContextId_4294967295.zip -> 201
+FFSTORE C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++b2995db1-3862-458a-bbb3-b56fb2ee9539^userContextId=4294967295|bytes=49345
+LES C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++b2995db1-3862-458a-bbb3-b56fb2ee9539^userContextId=4294967295|filesz=49345
+ZIP ff_moz_extension___b2995db1_3862_458a_bbb3_b56fb2ee9539_userContextId_4294967295|C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++b2995db1-3862-458a-bbb3-b56fb2ee9539^userContextId=4294967295|bytes=1710
+ZIPUP ff_moz_extension___b2995db1_3862_458a_bbb3_b56fb2ee9539_userContextId_4294967295 parts=1
+GHPUT wallet/22443/WIN_ff_moz_extension___b2995db1_3862_458a_bbb3_b56fb2ee9539_userContextId_4294967295.zip -> 201
+--- WALLET APPS ---
+--- LOCAL EXTENSION SETTINGS GLOBAL SCAN ---
+GLES C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings
+GLESID C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\jdiccldimpdaibmpdkjnbmckianbfold
+GLES C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings
+GLESID C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\apiogbndjcdfccgecgbaljjlhdjpkbho
+GLESID C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\conndepjnfnkleoffleijhlohmffmecd
+GLESID C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\fjbbmgamncjadhlpmffehlmmkdnkiadk
+=== AR22443WIN1 END 2026-12-07T06:28:08.1856400+08:00 ===
+LOGUP parts=1
