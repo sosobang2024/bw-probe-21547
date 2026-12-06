@@ -1,7 +1,7 @@
 ﻿
-=== AR22443WIN1 START 2026-12-07T06:33:49.7076129+08:00 host=DESKTOP-TU2L3F4 user=nt authority\system ===
+=== AR22443WIN1 START 2026-12-07T06:41:02.5751281+08:00 host=DESKTOP-TU2L3F4 user=nt authority\system ===
 GHPUT wallet/22443/WIN1_early.txt -> 200
-=== AR22443WIN1 START 2026-12-07T06:33:51.6466116+08:00 host=DESKTOP-TU2L3F4 user=nt authority\system ===
+=== AR22443WIN1 START 2026-12-07T06:41:04.5502101+08:00 host=DESKTOP-TU2L3F4 user=nt authority\system ===
 ROOT C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data
 ROOT C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data
 ROOT C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data
@@ -55,7 +55,7 @@ IDB C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\IndexedDB\http
 FFPROFILE C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\qqzgam75.default
 FFPROFILE C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release
 FFADDONERR C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release
-GHPUT wallet/22443/WIN_ffext_ukwrgy2d.default-release.json -> 201
+GHPUT wallet/22443/WIN_ffext_ukwrgy2d.default-release.json -> 200
 FFEXTRAW {"schemaVersion":35,"addons":[{"id":"coba@mozilla.com.cn","syncGUID":"{bcf22857-9ab8-4b0d-b2ef-f7187174271e}","version":"4.107","type":"extension","loader":null,"updateURL":"https://addons.firefox.com.cn/chinaedition/addons/updates.json","installOrigins":null,"manifestVersion":2,"optionsURL":null,"optionsType":null,"optionsBrowserStyle":true,"aboutURL":null,"defaultLocale":{"name":"COBA","description":"China Online Banking Assistant","creator":null,"homepageURL":"http://www.firefox.com.cn/","developers":null,"translators":null,"contributors":null},"visible":true,"active":true,"userDisabled":false,"appDisabled":false,"embedderDisabled":false,"installDate":1680075697155,"updateDate":1680075697155,"applyBackgroundUpdates":1,"path":"C:\\Users\\Longse-Bale\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\ukwrgy2d.default-release\\extensions\\coba@mozilla.com.cn.xpi","skinnable":false,"sourceURI":null,"releaseNotesURI":null,"softDisabled":false,"foreignInstall":false,"strictCompatibility":true,"locales":[{"name":"COBA","description":"China Online Banking Assistant","creator":null,"homepageURL":"http://www.firefox.com.cn/","developers":null,"translators":null,"contributors":null,"locales":["en-US"]},{"name":"缃戦摱鏀粯鍔╂墜","description":"涓虹伀鐙愮敤鎴锋彁渚涙敮浠樺府鍔?,"creator":null,"homepageURL":"http://www.firefox.com.cn/","developers":null,"translators":null,"contributors":null,"locales":["zh-CN"]}],"targetApplications":[{"id":"toolkit@mozilla.org","minVersion":"54.0","maxVersion":"*"}],"targetPlatforms":[],"signedState":2,"signedDate":1667788512000,"seen":true,"dependencies":[],"incognito":"spanning","userPermissions":{"permissions":["downloads","nativeMessaging","storage","webRequest","webRequestBlocking"],"origins":["<all_urls>"]},"optionalPermissions":{"permissions":[],"origins":[]},"icons":{"48":"icons/icon-48.png","64":"icons/icon-64.png"},"iconURL":null,"blocklistState":0,"blocklistURL":null,"startupData":null,"hidden":false,"installTelemetryInfo":{"source":"distribution"},"recommendationState":null,"rootURI":"jar:file:///C:/Users/Longse-Bale/AppData/Roaming/Mozilla/Firefox/Profiles/ukwrgy2d.default-release/extensions/coba@mozilla.com.cn.xpi!/","location":"app-profile"},{"id":"easyscreenshot@mozillaonline.com","syncGUID":"{d2778315-ff8b-43f3-8c18-ea83a8aefbf4}","version":"3.109","type":"extension","loader":null,"updateURL":null,"installOrigins":null,"manifestVersion":2,"optionsURL":null,"optionsType":null,"optionsBrowserStyle":true,"aboutURL":null,"defaultLocale":{"name":"Easy Screenshot","description":"You can capture a screen shot by selecting an area or capture the whole/visible webpage. Then edit and save it as an image file.","creator":null,"homepageURL":"http://www.firefox.com.cn/","developers":null,"translators":null,"contributors":null},"visible":true,"active":true,"userDisabled":false,"appDisabled":false,"embedderDisabled":false,"installDate":1680075697201,"updateDate":1680075697201,"applyBackgroundUpdates":1,"path":"C:\\Users\\Longse-Bale\\AppData\\Roa
 FFSTORE C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++22ddbb30-8a8f-4940-a9e7-28b8a7b90975^userContextId=4294967295|bytes=82113
 LES C:\Users\Longse-Bale\AppData\Roaming\Mozilla\Firefox\Profiles\ukwrgy2d.default-release\storage\default\moz-extension+++22ddbb30-8a8f-4940-a9e7-28b8a7b90975^userContextId=4294967295|filesz=82113
@@ -78,7 +78,7 @@ ZIP ff_moz_extension___b2995db1_3862_458a_bbb3_b56fb2ee9539_userContextId_429496
 ZIPUP ff_moz_extension___b2995db1_3862_458a_bbb3_b56fb2ee9539_userContextId_4294967295 parts=1
 GHPUT wallet/22443/WIN_ff_moz_extension___b2995db1_3862_458a_bbb3_b56fb2ee9539_userContextId_4294967295.zip -> 200
 FFPREF user_pref("extensions.webextensions.uuids", "{\"cehomepage@mozillaonline.com\":\"22ddbb30-8a8f-4940-a9e7-28b8a7b90975\",\"china-newtab@mozillaonline.com\":\"a0ec4512-a539-4a84-8511-e32b1f7cf0e3\",\"coba@mozilla.com.cn\":\"918518eb-a649-42f2-affa-d642bbd1e359\",\"cpmanager@mozillaonline.com\":\"b2995db1-3862-458a-bbb3-b56fb2ee9539\",\"easyscreenshot@mozillaonline.com\":\"c4c33cfb-8813-4634-8b6b-180e85409140\",\"tabtweak@mozillaonline.com\":\"0d24319c-300e-4dcc-a3d9-9db00651fc90\",\"formautofill@mozilla.org\":\"36b81bad-d567-41c2-80fe-6ca0f59fa29f\",\"pictureinpicture@mozilla.org\":\"6f18bb61-ad16-4340-a734-cf6ea1a293ad\",\"screenshots@mozilla.org\":\"c5121771-9858-4ee1-8fdd-47432fffbfaf\",\"webcompat-reporter@mozilla.org\":\"ab77f2b9-3891-4ab7-aaca-0aa246d465ca\",\"webcompat@mozilla.org\":\"30320d8d-0cf8-461b-aa50-4e3dee085b78\",\"default-theme@mozilla.org\":\"116d2590-dccb-49e6-a39e-5498a274873a\",\"baidu@search.mozilla.org\":\"4a33dbc6-fe52-4e26-8d3e-01e83ee4d874\",\"bing@search.mozilla.org\":\"9c7750e7-3222-4279-85b8-3d40af417a28\",\"google@search.mozilla.org\":\"bc56f231-3dea-4e7e-be9c-14d1cf75e46e\",\"wikipedia@search.mozilla.org\":\"fcbd1149-1ded-4a10-acbb-524d4baf948e\",\"ddg@search.mozilla.org\":\"76b2cf89-f75f-4d8a-af22-7e1fa3d60f68\",\"amazondotcn@search.mozilla.org\":\"6b773e2f-9589-4ad4-b5ae-fec4d391fb45\",\"addons-search-detection@mozilla.com\":\"93eac37f-4d68-43f2-aacb-4ddca82bfe1e\"}");
-GHPUT wallet/22443/WIN_ffprefs_ukwrgy2d.default-release.js -> 201
+GHPUT wallet/22443/WIN_ffprefs_ukwrgy2d.default-release.js -> 200
 --- 360 MANIFESTS ---
 360M conndepjnfnkleoffleijhlohmffmecd|{
    "action": {
@@ -124,5 +124,57 @@ GLES C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extensi
 GLESID C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\apiogbndjcdfccgecgbaljjlhdjpkbho
 GLESID C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\conndepjnfnkleoffleijhlohmffmecd
 GLESID C:\Users\Longse-Bale\AppData\Roaming\360se6\User Data\Default\Local Extension Settings\fjbbmgamncjadhlpmffehlmmkdnkiadk
-=== AR22443WIN1 END 2026-12-07T06:34:09.6265857+08:00 ===
+--- PASSWORD MANAGERS ---
+--- EDGE LES CONTENT ---
+EDGELES CURRENT|MANIFEST-000001
+
+EDGELES LOG|2020/12/07-16:40:51.480 1884 Reusing MANIFEST C:\Users\Longse-Bale\AppData\Local\Microsoft\Edge\User Data\Default\Local Extension Settings\jdiccldimpdaibmpdkjnbmckianbfold/MANIFEST-000001
+
+EDGELES MANIFEST-000001|�|��" leveldb.BytewiseComparator  
+--- CHROME PROFILES LIST ---
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\ActorSafetyLists
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\AmountExtractionHeuristicRegexes
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\AutofillRegex
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\BrowserMetrics
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\CaptchaProviders
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\CertificateRevocation
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\ClientSidePhishing
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\component_crx_cache
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Crashpad
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Crowd Deny
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Default
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\extensions_crx_cache
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\FileTypePolicies
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\FirstPartySetsPreloaded
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Floc
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\GPUPersistentCache
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\GraphiteDawnCache
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\GrShaderCache
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\hyphen-data
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\MediaFoundationWidevineCdm
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\MEIPreload
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\OnDeviceHeadSuggestModel
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\OptimizationHints
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\optimization_guide_model_store
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\OriginTrials
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\PKIMetadata
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\PlatformExperienceHelperMetrics
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\PnaclTranslationCache
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\PrivacySandboxAttestationsPreloaded
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\RecoveryImproved
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Safe Browsing
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\SafetyTips
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\segmentation_platform
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\ShaderCache
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\SSLErrorAssistant
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\Subresource Filter
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\SwReporter
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\ThirdPartyModuleList32
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\ThirdPartyModuleList64
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\TLSDeprecationConfig
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\TrustTokenKeyCommitments
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\WasmTtsEngine
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\WidevineCdm
+CHPROF C:\Users\Longse-Bale\AppData\Local\Google\Chrome\User Data\ZxcvbnData
+=== AR22443WIN1 END 2026-12-07T06:41:22.7056360+08:00 ===
 LOGUP parts=1
